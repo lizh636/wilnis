@@ -33,6 +33,14 @@
   4. Settings → Notifications 里邮件通知是否被关闭；
   5. 邀请 **7 天**过期，过期请联系维护者重发。
 
+## 提交身份说明
+
+- 本仓库的提交统一署名为 `Wilnis Project <219658856+lizh636@users.noreply.github.com>`，
+  关联到维护者 @lizh636 的 GitHub 账号，贡献记录不会错记到他人名下；
+- **不要**使用 `xxx@users.noreply.github.com` 这种不带数字 ID 的旧式 noreply 邮箱——
+  GitHub 会把它解析成同名账号（本仓库之前就因此把提交错误归给了一个陌生人 `wilnis`）；
+- 从自己 fork 提交 PR 时，用自己账号配置的邮箱即可。
+
 ## 提交前自检
 
 | 改动范围 | 命令 |
