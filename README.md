@@ -72,6 +72,16 @@ docs/         架构、接线、常量、协议、快速开始、验证清单、
 - `firmware/` 基于 xiaozhi-esp32（MIT），保留上游版权声明；第三方组件与素材见 [NOTICE.md](NOTICE.md)。
 - 文档：CC BY 4.0（转载/引用请注明出处）。
 
+## 团队成员
+
+| 成员 | GitHub |
+|---|---|
+| 李子豪 | [@lizh636](https://github.com/lizh636) |
+| 赵涵 | [@zhao-han-1](https://github.com/zhao-han-1) |
+| 李晨鑫 | 待补充 |
+
+完整分工与版权说明见 [AUTHORS.md](AUTHORS.md)。
+
 ## 致谢
 
 [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)（语音交互框架与板级驱动）、Espressif ESP-IDF、
