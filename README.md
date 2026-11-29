@@ -78,7 +78,7 @@ docs/         架构、接线、常量、协议、快速开始、验证清单、
 |---|---|
 | 李子豪 | [@lizh636](https://github.com/lizh636) |
 | 赵涵 | [@zhao-han-1](https://github.com/zhao-han-1) |
-| 李晨鑫 | 待补充 |
+| 李晨鑫 | [@xiaoli-commits](https://github.com/xiaoli-commits) |
 
 完整分工与版权说明见 [AUTHORS.md](AUTHORS.md)。
 

@@ -7,7 +7,7 @@
 |---|---|---|
 | 李子豪 | [@lizh636](https://github.com/lizh636) | 感知板固件、小程序、云函数、系统集成与联调 |
 | 赵涵 | [@zhao-han-1](https://github.com/zhao-han-1) | 硬件与云台、文档与测试（按实际贡献补充） |
-| 李晨鑫 | 待补充 | 硬件接线与调试、测试与演示（按实际贡献补充） |
+| 李晨鑫 | [@xiaoli-commits](https://github.com/xiaoli-commits) | 硬件接线与调试、测试与演示（按实际贡献补充） |
 
 ## 说明
 
