@@ -1,0 +1,55 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "威尔尼斯",
+				"backgroundColor": "#0a0e17",
+				"backgroundTextStyle": "light",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/detail/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "系统详情",
+				"backgroundColor": "#0a0e17",
+				"backgroundTextStyle": "light",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/add/add",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "添加系统",
+				"backgroundColor": "#0a0e17"
+			}
+		},
+		{
+			"path": "pages/share/share",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "共享系统",
+				"backgroundColor": "#0a0e17"
+			}
+		},
+		{
+			"path": "pages/observe/observe",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "云台控制",
+				"backgroundColor": "#0a0e17",
+				"backgroundTextStyle": "light"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "威尔尼斯",
+		"navigationBarBackgroundColor": "#0a0e17",
+		"backgroundColor": "#0a0e17"
+	}
+}

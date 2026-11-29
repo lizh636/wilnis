@@ -1,0 +1,332 @@
+{
+  "generatedAt": "2026-11-06T07:42:29.120Z",
+  "cases": [
+    {
+      "id": 1,
+      "name": "超长名称 5000 字",
+      "ms": 1,
+      "ok": true,
+      "detail": "nameLen=40"
+    },
+    {
+      "id": 2,
+      "name": "传感器 500 个",
+      "ms": 1,
+      "ok": true,
+      "detail": "len=40"
+    },
+    {
+      "id": 3,
+      "name": "非法 key（中文/符号）",
+      "ms": 1,
+      "ok": true,
+      "detail": "key=sensor_1"
+    },
+    {
+      "id": 4,
+      "name": "重复 key 去重",
+      "ms": 1,
+      "ok": true,
+      "detail": "x,x_2"
+    },
+    {
+      "id": 5,
+      "name": "滑条 max=999999",
+      "ms": 1,
+      "ok": true,
+      "detail": "max=1000"
+    },
+    {
+      "id": 6,
+      "name": "空 payload",
+      "ms": 1,
+      "ok": true,
+      "detail": "INVALID_NAME"
+    },
+    {
+      "id": 7,
+      "name": "未知控制项",
+      "ms": 1,
+      "ok": true,
+      "detail": "UNKNOWN_CONTROL"
+    },
+    {
+      "id": 8,
+      "name": "越权控制",
+      "ms": 1,
+      "ok": true,
+      "detail": "FORBIDDEN"
+    },
+    {
+      "id": 9,
+      "name": "越权删除",
+      "ms": 1,
+      "ok": true,
+      "detail": "FORBIDDEN"
+    },
+    {
+      "id": 10,
+      "name": "上报 2000 条读数",
+      "ms": 1,
+      "ok": true,
+      "detail": "accepted=1"
+    },
+    {
+      "id": 11,
+      "name": "10KB 字符串值",
+      "ms": 1,
+      "ok": true,
+      "detail": "accepted=0"
+    },
+    {
+      "id": 12,
+      "name": "对象/数组值",
+      "ms": 1,
+      "ok": true,
+      "detail": "accepted=0"
+    },
+    {
+      "id": 13,
+      "name": "重复 key 只写一次",
+      "ms": 1,
+      "ok": true,
+      "detail": "rows=1"
+    },
+    {
+      "id": 14,
+      "name": "未知传感器 key",
+      "ms": 1,
+      "ok": true,
+      "detail": "unknown=hacker"
+    },
+    {
+      "id": 15,
+      "name": "无效 access_key",
+      "ms": 1,
+      "ok": true,
+      "detail": "status=401"
+    },
+    {
+      "id": 16,
+      "name": "非法告警类型/级别",
+      "ms": 1,
+      "ok": true,
+      "detail": "level=warn"
+    },
+    {
+      "id": 17,
+      "name": "500 字告警消息",
+      "ms": 1,
+      "ok": true,
+      "detail": "len=120"
+    },
+    {
+      "id": 18,
+      "name": "巴法云非 JSON 消息",
+      "ms": 4,
+      "ok": true,
+      "detail": "消息不是合法 JSON"
+    },
+    {
+      "id": 19,
+      "name": "同一 unix 去重",
+      "ms": 1,
+      "ok": true,
+      "detail": "1/0"
+    },
+    {
+      "id": 20,
+      "name": "100KB 单条消息",
+      "ms": 1,
+      "ok": true,
+      "detail": "applied=0"
+    }
+  ],
+  "concurrency": [
+    {
+      "n": 1,
+      "ms": 1,
+      "avgMs": 1,
+      "success": 1,
+      "total": 1
+    },
+    {
+      "n": 5,
+      "ms": 1,
+      "avgMs": 0.2,
+      "success": 5,
+      "total": 5
+    },
+    {
+      "n": 10,
+      "ms": 1,
+      "avgMs": 0.1,
+      "success": 10,
+      "total": 10
+    },
+    {
+      "n": 20,
+      "ms": 1,
+      "avgMs": 0.05,
+      "success": 20,
+      "total": 20
+    },
+    {
+      "n": 40,
+      "ms": 1,
+      "avgMs": 0.03,
+      "success": 40,
+      "total": 40
+    }
+  ],
+  "network": [
+    {
+      "bytes": 64,
+      "ms": 145,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 96,
+      "ms": 46,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 120,
+      "ms": 48,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 128,
+      "ms": 48,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 132,
+      "ms": 43,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 140,
+      "ms": 42,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 160,
+      "ms": 42,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 200,
+      "ms": 43,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 256,
+      "ms": 43,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 512,
+      "ms": 42,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 64,
+      "ms": 48,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 96,
+      "ms": 46,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 120,
+      "ms": 48,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 128,
+      "ms": 47,
+      "ok": true,
+      "code": 0,
+      "message": "OK"
+    },
+    {
+      "bytes": 132,
+      "ms": 43,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 140,
+      "ms": 42,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 160,
+      "ms": 42,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 200,
+      "ms": 42,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 256,
+      "ms": 42,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    },
+    {
+      "bytes": 512,
+      "ms": 43,
+      "ok": false,
+      "code": 10002,
+      "message": "Incorrect request parameters."
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "passed": 20,
+    "failed": 0,
+    "avgCaseMs": 1.15,
+    "maxCaseMs": 4,
+    "concurrencyMax": 40
+  }
+}

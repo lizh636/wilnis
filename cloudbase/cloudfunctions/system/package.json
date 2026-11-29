@@ -1,0 +1,9 @@
+{
+  "name": "system",
+  "version": "1.0.0",
+  "description": "威尔尼斯：系统创建/删除/控制指令",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

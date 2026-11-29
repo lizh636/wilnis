@@ -1,0 +1,9 @@
+{
+  "name": "wellsness-mcu-monitor",
+  "version": "1.1.0",
+  "description": "威尔尼斯 - 单片机系统监控小程序（微信云开发）",
+  "private": true,
+  "scripts": {
+    "test": "node ../cloudbase/tests/run.js"
+  }
+}

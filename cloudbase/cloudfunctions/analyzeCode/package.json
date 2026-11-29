@@ -1,0 +1,9 @@
+{
+  "name": "analyzeCode",
+  "version": "1.0.0",
+  "description": "威尔尼斯：调用大模型分析单片机代码",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

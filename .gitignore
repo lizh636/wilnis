@@ -1,0 +1,28 @@
+# 系统
+.DS_Store
+Thumbs.db
+
+# Node / 前端
+node_modules/
+unpackage/
+dist/
+.hbuilderx/
+*.log
+
+# 微信云函数依赖
+cloudbase/cloudfunctions/**/node_modules/
+
+# ESP-IDF
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+*.bin
+
+# 本地配置 / 密钥
+.env
+.env.*
+*.pem
+*.key
+secrets/

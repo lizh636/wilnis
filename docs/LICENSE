@@ -1,0 +1,6 @@
+本目录（docs/）下的文档采用 CC BY 4.0 许可：
+
+https://creativecommons.org/licenses/by/4.0/
+
+你可以自由复制、修改、分发，但需注明出处（本仓库链接）。
+代码部分（firmware/、gimbal/、miniprogram/、cloudbase/、tools/）采用 MIT，见仓库根 LICENSE。

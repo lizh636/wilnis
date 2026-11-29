@@ -1,0 +1,9 @@
+{
+  "name": "device",
+  "version": "1.0.0",
+  "description": "威尔尼斯：设备上报与指令拉取（HTTP 访问服务）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
